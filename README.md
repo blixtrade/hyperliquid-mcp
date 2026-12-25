@@ -1,32 +1,65 @@
-# Hyperliquid CLI & MCP Server (`hyperliquid-mcp`)
+<p align="center">
+  <img src="assets/hero.svg" alt="Hyperliquid MCP — Zero-Key Perps, Funding & Whale Tracker" width="100%">
+</p>
 
-Zero-dependency, **zero-API-key** read-only **Hyperliquid** CLI, Node.js library, and **native MCP server** for Claude Desktop, Cursor, Windsurf, and Claude Code. Inspect all 230+ perpetual markets, annualized funding rates, L2 order book depth/imbalance, whale positions, liquidation prices, fills, and spot balances directly from `api.hyperliquid.xyz/info`.
+<p align="center">
+  <a href="https://github.com/blixtrade/hyperliquid-mcp/stargazers"><img src="https://img.shields.io/github/stars/blixtrade/hyperliquid-mcp?style=for-the-badge&logo=github&color=50e3c2&labelColor=0b101b" alt="GitHub stars"></a>
+  <a href="https://github.com/blixtrade/hyperliquid-mcp/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/blixtrade/hyperliquid-mcp/test.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=CI&labelColor=0b101b" alt="CI"></a>
+  <img src="https://img.shields.io/badge/Dependencies-0-14f195?style=for-the-badge&logo=npm&logoColor=white&labelColor=0b101b" alt="0 Dependencies">
+  <img src="https://img.shields.io/badge/MCP-Ready-8b5cf6?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0b101b" alt="MCP Ready">
+  <img src="https://img.shields.io/badge/Markets-235%20Perps-10b981?style=for-the-badge&labelColor=0b101b" alt="235 Markets">
+  <img src="https://img.shields.io/badge/Node-%E2%89%A522-5FA04E?style=for-the-badge&logo=node.js&logoColor=white&labelColor=0b101b" alt="Node 22+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge&labelColor=0b101b" alt="MIT"></a>
+</p>
 
-[![GitHub stars](https://img.shields.io/github/stars/blixtrade/hyperliquid-mcp?style=flat&color=14f195)](https://github.com/blixtrade/hyperliquid-mcp/stargazers) ![Node 22+](https://img.shields.io/badge/node-%E2%89%A522-5FA04E?logo=node.js&logoColor=white) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-2ea44f) ![MCP Ready](https://img.shields.io/badge/MCP-ready-7c3aed) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![CI](https://github.com/blixtrade/hyperliquid-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/blixtrade/hyperliquid-mcp/actions/workflows/test.yml)
+<p align="center">
+  <b><a href="#-quick-start">⚡ Quick Start</a></b> ·
+  <b><a href="#-mcp-server">🤖 MCP Server</a></b> ·
+  <b><a href="#-programmatic-api">📦 API</a></b> ·
+  <b><a href="https://blixtrade.github.io">🌐 Live Web Scanner</a></b> ·
+  <b><a href="https://github.com/blixtrade">🛠️ All 45+ Tools</a></b>
+</p>
 
-## Quick start (CLI)
+<p align="center">
+  <img src="assets/demo.svg" alt="hyperliquid-mcp live terminal demo" width="880">
+</p>
+---
 
-Requires **Node.js 22+**. Zero dependencies, zero API keys, read-only (no private keys).
+## 📈 Features
+
+| Command / Tool | What it returns |
+|---|---|
+| 📊 **`markets`** | All 235+ Hyperliquid perps with mark/oracle price, 24h change, volume, open interest & max leverage |
+| 💸 **`funding`** | Annualized funding APR scanner (`--sort abs|high|low`) for carry trades & overcrowded positioning |
+| 📖 **`book <COIN>`** | L2 order book mid price, spread in **bps**, 1% bid/ask USD depth & order-book imbalance % |
+| 🐋 **`trader <0x...>`** | Live whale equity, margin ratio %, withdrawable USD, open positions, entry/liquidation prices, leverage & uPnL |
+| 🧾 **`fills` / `spot`** | Recent trader execution fills with closed PnL & fees, plus Hyperliquid spot token balances |
+| 🤖 **`--mcp`** | Native zero-key MCP stdio server exposing **6 read-only tools** to Claude Desktop, Cursor & Windsurf |
+
+---
+
+## ⚡ Quick Start
 
 ```bash
 # Top perp markets by 24h volume
 npx -y github:blixtrade/hyperliquid-mcp markets --limit 15
 
-# Highest annualized funding rates (carry / sentiment scanner)
+# Highest annualized funding rates (carry / arb scanner)
 npx -y github:blixtrade/hyperliquid-mcp funding --sort abs --limit 15
 
-# L2 order book spread (bps), 1% bid/ask USD depth & imbalance
+# L2 order book spread (bps), 1% USD depth & imbalance
 npx -y github:blixtrade/hyperliquid-mcp book BTC
 
-# Inspect any whale/trader wallet: equity, margin ratio, positions, liq prices & uPnL
+# Inspect any Hyperliquid whale wallet
 npx -y github:blixtrade/hyperliquid-mcp trader 0x...
-npx -y github:blixtrade/hyperliquid-mcp fills 0x... --limit 20
-npx -y github:blixtrade/hyperliquid-mcp spot 0x...
+npx -y github:blixtrade/hyperliquid-mcp fills 0x... --md
 ```
 
-Add `--json`, `--csv`, or `--md` to any command for pipelines, bots, or Discord/GitHub reports.
+Add `--json`, `--csv`, or `--md` to any command.
 
-## Use as an MCP Server (Claude Desktop / Cursor / Claude Code)
+---
+
+## 🤖 MCP Server
 
 ```json
 {
@@ -39,9 +72,11 @@ Add `--json`, `--csv`, or `--md` to any command for pipelines, bots, or Discord/
 }
 ```
 
-Exposed tools (6): `hyperliquid_markets`, `hyperliquid_funding`, `hyperliquid_orderbook`, `hyperliquid_trader`, `hyperliquid_fills`, `hyperliquid_spot`.
+Tools (6): `hyperliquid_markets` · `hyperliquid_funding` · `hyperliquid_orderbook` · `hyperliquid_trader` · `hyperliquid_fills` · `hyperliquid_spot`.
 
-## Programmatic API (ESM + TypeScript)
+---
+
+## 📦 Programmatic API
 
 ```js
 import { getMarkets, getFundingRates, getOrderBook, getTrader } from "hyperliquid-mcp";
@@ -51,6 +86,6 @@ const book = await getOrderBook("HYPE");
 const whale = await getTrader("0x...");
 ```
 
-## Contributing & License
+## 🧪 Contributing & License
 
-Offline tests run with `npm test`. Part of the free open-source **[Blix Trade](https://github.com/blixtrade)** multi-chain toolkit. MIT Licensed.
+Run offline tests with `npm test`. Part of **[Blix Trade](https://github.com/blixtrade)** · [SECURITY.md](SECURITY.md) · **MIT Licensed.**

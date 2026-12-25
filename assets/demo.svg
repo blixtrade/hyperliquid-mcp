@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="274" viewBox="0 0 920 274">
+  <rect width="920" height="274" rx="14" fill="#0b101b" stroke="#24304d" stroke-width="1.4"/>
+  <rect width="920" height="40" rx="14" fill="#121a2d"/>
+  <rect y="26" width="920" height="14" fill="#121a2d"/>
+  <line x1="0" y1="40" x2="920" y2="40" stroke="#24304d" stroke-width="1"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="460" y="24" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="600">hyperliquid-mcp — Perps, Funding &amp; Whale Positions</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.2">
+    <text x="26" y="70" fill="#14f195" font-weight="700">$ <tspan fill="#f8fafc" font-weight="500">npx -y github:blixtrade/hyperliquid-mcp funding --limit 5</tspan></text>
+    <text x="26" y="98" fill="#94a3b8" font-weight="700" xml:space="preserve">COIN  MARK        24H      VOL 24H  OPEN INT  FUNDING APR  MAX LEV</text>
+    <text x="26" y="120" fill="#334155" font-weight="400" xml:space="preserve">----  ----------  -------  -------  --------  -----------  -------</text>
+    <text x="26" y="142" fill="#f87171" font-weight="400" xml:space="preserve">INIT  $0.2390     +20.68%  $9.08M   $2.05M    -4370.39%    3x</text>
+    <text x="26" y="164" fill="#f87171" font-weight="400" xml:space="preserve">BABY  $0.004993   +8.03%   $1.22M   $554.8K   -295.92%     3x</text>
+    <text x="26" y="186" fill="#14f195" font-weight="400" xml:space="preserve">XTEN  $0.1780     +1.29%   $1.25M   $8.74M    +248.84%     3x</text>
+    <text x="26" y="208" fill="#f87171" font-weight="400" xml:space="preserve">NOT   $0.0002840  +0.35%   $261.8K  $462.1K   -192.53%     3x</text>
+    <text x="26" y="230" fill="#14f195" font-weight="400" xml:space="preserve">STBL  $0.01411    +2.14%   $96.9K   $927.7K   +108.90%     3x</text>
+  </g>
+</svg>
