@@ -1,0 +1,32 @@
+# Hyperliquid Perps & Spot MCP Server
+
+> Zero-API-key Hyperliquid CLI & MCP server: 235+ perp markets, funding APR scanner, L2 order book depth, whale positions & PnL.
+
+- Repository: https://github.com/blixtrade/hyperliquid-mcp
+- Landing Page: https://blixtrade.github.io/hyperliquid-mcp/
+- Ecosystem Hub (45+ tools): https://blixtrade.github.io
+- Organization: https://github.com/blixtrade
+- License: MIT (Zero runtime dependencies, zero API keys required)
+
+## Quick Run (CLI)
+
+```bash
+npx -y github:blixtrade/hyperliquid-mcp --help
+```
+
+## Claude Desktop / Cursor / Windsurf MCP Config
+
+```json
+{
+  "mcpServers": {
+    "hyperliquid-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:blixtrade/hyperliquid-mcp",
+        "--mcp"
+      ]
+    }
+  }
+}
+```
