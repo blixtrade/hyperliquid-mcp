@@ -1,0 +1,24 @@
+{
+  "name": "hyperliquid-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency, zero-API-key Hyperliquid CLI & MCP server for Claude, Cursor, and Windsurf: live perp markets, funding APR scanner, L2 order book depth, whale positions, PnL, fills & spot balances.",
+  "type": "module",
+  "bin": {
+    "hyperliquid-mcp": "bin/hyperliquid-mcp.js",
+    "hl": "bin/hyperliquid-mcp.js"
+  },
+  "scripts": {
+    "start": "node bin/hyperliquid-mcp.js",
+    "mcp": "node bin/hyperliquid-mcp.js --mcp",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" },
+  "keywords": ["hyperliquid", "mcp", "mcp-server", "perps", "funding-rate", "orderbook", "whale-tracker", "crypto", "defi", "claude", "cursor", "trading"],
+  "homepage": "https://blixtrade.github.io/",
+  "repository": { "type": "git", "url": "git+https://github.com/blixtrade/hyperliquid-mcp.git" },
+  "license": "MIT",
+  "files": ["bin", "lib", "index.js", "index.d.ts"],
+  "main": "./index.js",
+  "exports": { "types": "./index.d.ts", "import": "./index.js" },
+  "types": "./index.d.ts"
+}

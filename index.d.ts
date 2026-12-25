@@ -1,0 +1,15 @@
+export declare const DEFAULT_API: string;
+export declare const MCP_PROTOCOL_VERSION: string;
+export declare function isEvmAddress(s: unknown): boolean;
+export declare function info(body: Record<string, any>, opts?: Record<string, any>): Promise<any>;
+export declare function parseMarkets(raw: any): Array<Record<string, any>>;
+export declare function parseOrderBook(raw: any, coin?: string): Record<string, any>;
+export declare function parseTraderState(raw: any, address?: string): Record<string, any>;
+export declare function getMarkets(opts?: { limit?: number; sort?: "volume" | "oi" | "change" | "funding"; minOi?: number }): Promise<Array<Record<string, any>>>;
+export declare function getFundingRates(opts?: { limit?: number; sort?: "abs" | "high" | "low"; minOi?: number }): Promise<Array<Record<string, any>>>;
+export declare function getOrderBook(coin: string): Promise<Record<string, any>>;
+export declare function getTrader(address: string): Promise<Record<string, any>>;
+export declare function getFills(address: string, opts?: { limit?: number }): Promise<Array<Record<string, any>>>;
+export declare function getSpotBalances(address: string): Promise<Array<Record<string, any>>>;
+export declare function createMcpHandler(opts: Record<string, any>): (msg: Record<string, any>) => Promise<Record<string, any> | null>;
+export declare function startMcpServer(opts: Record<string, any>): void;
