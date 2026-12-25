@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Hyperliquid MCP — Zero-Key Perps, Funding & Whale Tracker" width="100%">
+  <img src="assets/hero.png" alt="Hyperliquid MCP — Zero-Key Perps, Funding & Whale Tracker" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/hyperliquid.jpg" alt="hyperliquid" height="26">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/claude.svg" alt="claude" height="26">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/cursor.svg" alt="cursor" height="26">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/nodejs.svg" alt="nodejs" height="26">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/typescript.svg" alt="typescript" height="26">
 </p>
 
 <p align="center">
