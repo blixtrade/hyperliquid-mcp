@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "hyperliquid-mcp",
   "display_name": "Hyperliquid Perps & Spot MCP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-key Hyperliquid MCP: 230+ perp markets, funding APR, L2 book, whales & PnL.",
   "author": {
     "name": "Blix Trade",

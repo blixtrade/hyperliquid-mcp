@@ -3,7 +3,7 @@
   "name": "io.github.blixtrade/hyperliquid-mcp",
   "title": "Hyperliquid Perps & Spot MCP Server",
   "description": "Zero-key Hyperliquid MCP: 230+ perp markets, funding APR, L2 book, whales & PnL.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://blixtrade.github.io/hyperliquid-mcp/",
   "repository": {
     "url": "https://github.com/blixtrade/hyperliquid-mcp",
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "hyperliquid-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
