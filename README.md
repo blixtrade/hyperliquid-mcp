@@ -20,12 +20,17 @@
   <b><a href="#-quick-start">⚡ Quick Start</a></b> ·
   <b><a href="#-mcp-server">🤖 MCP Server</a></b> ·
   <b><a href="#-programmatic-api">📦 API</a></b> ·
-  <b><a href="https://blixtrade.github.io">🌐 Live Web Scanner</a></b> ·
+  <b><a href="https://blixtrade.github.io">🌐 Live Web Scanner</a></b> ·  <b><a href="https://memecoinapi.com/?utm_source=github&utm_medium=readme&utm_campaign=hyperliquid-mcp">🔌 Memecoin API</a></b> ·
+
   <b><a href="https://github.com/blixtrade">🛠️ All 45+ Tools</a></b>
 </p>
 
 <p align="center">
   <img src="assets/demo.svg" alt="hyperliquid-mcp live terminal demo" width="880">
+</p>
+
+<p align="center">
+  <b>Building a bot, scanner, or AI agent?</b> <a href="https://memecoinapi.com/?utm_source=github&utm_medium=readme&utm_campaign=hyperliquid-mcp"><b>memecoinapi.com</b></a> gives you 88 hosted Solana, pump.fun &amp; multi-chain endpoints + live WebSocket + hosted MCP. &nbsp;<a href="https://memecoinapi.com/keys?utm_source=github&utm_medium=readme&utm_campaign=hyperliquid-mcp"><b>Get an API key &rarr;</b></a>
 </p>
 ---
 
@@ -89,6 +94,10 @@ const funding = await getFundingRates({ limit: 10, sort: "abs" });
 const book = await getOrderBook("HYPE");
 const whale = await getTrader("0x...");
 ```
+
+## 🔌 Hosted API & Data Feeds
+
+Building a trading bot, dashboard, or AI agent? **[memecoinapi.com](https://memecoinapi.com/?utm_source=github&utm_medium=readme-footer&utm_campaign=hyperliquid-mcp)** provides 88 hosted Solana, pump.fun, and multi-chain endpoints (token metadata, rug/safety checks, holders, bundles, snipers, wallet PnL, trending, live WebSocket & hosted MCP). **[Get an API key →](https://memecoinapi.com/keys?utm_source=github&utm_medium=readme-footer&utm_campaign=hyperliquid-mcp)**
 
 ## 🧪 Contributing & License
 
