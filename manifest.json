@@ -1,0 +1,40 @@
+{
+  "manifest_version": "0.3",
+  "name": "hyperliquid-mcp",
+  "display_name": "Hyperliquid Perps & Spot MCP",
+  "version": "1.0.0",
+  "description": "Zero-key Hyperliquid MCP: 230+ perp markets, funding APR, L2 book, whales & PnL.",
+  "author": {
+    "name": "Blix Trade",
+    "url": "https://blixvip.com"
+  },
+  "homepage": "https://blixtrade.github.io/hyperliquid-mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blixtrade/hyperliquid-mcp"
+  },
+  "support": "https://github.com/blixtrade/hyperliquid-mcp/issues",
+  "license": "MIT",
+  "keywords": [
+    "crypto",
+    "mcp",
+    "defi",
+    "blixtrade"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "bin/hyperliquid-mcp.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/hyperliquid-mcp.js",
+        "--mcp"
+      ]
+    }
+  },
+  "compatibility": {
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
